@@ -1,0 +1,1 @@
+You can find the full documentation for ID3TagEditor [here](https://chicio.github.io/ID3TagEditor/documentation/id3tageditor/).
